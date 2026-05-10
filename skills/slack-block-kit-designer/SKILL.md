@@ -1,18 +1,18 @@
 ---
 name: slack-block-kit-designer
 description: >
-  Designs Slack Block Kit messages and emits the layout as JSON plus a Block Kit
-  Builder preview URL. Output is language-agnostic — the calling context handles
-  translating to whatever Slack SDK the project uses. Use this skill whenever the
-  user wants to design, build, or compose a Slack message with structure beyond
-  plain text — including notifications, alerts, digests, reports, approval
-  requests, polls, task lists, search results, welcome messages, modals, or App
-  Home views — even if they don't say "Block Kit" by name. Trigger on phrases
-  like "design a Slack message that...", "build a Slack notification for X",
-  "format this for Slack", "make a Slack approval flow", "Slack digest", or any
-  request involving headers, sections, dividers, buttons, select menus, or
-  interactive Slack elements. Always reach for this skill for Slack message
-  design — even casual asks like "draft a Slack message about X".
+  Use when the user wants to design, build, or compose a Slack message with
+  structure beyond plain text — notifications, alerts, digests, reports,
+  approval requests, polls, task lists, search results, welcome messages,
+  modals, or App Home views — even if they don't say "Block Kit" by name.
+  Triggers on phrases like "design a Slack message that...", "build a Slack
+  notification for X", "format this for Slack", "make a Slack approval flow",
+  "Slack digest", or any request involving headers, sections, dividers,
+  buttons, select menus, or interactive Slack elements. Reach for this skill
+  for any Slack message design ask — even casual ones like "draft a Slack
+  message about X". Output is language-agnostic JSON plus a Block Kit Builder
+  preview URL; the calling context translates to its Slack SDK.
+user-invocable: false
 ---
 
 # Slack Block Kit Designer
